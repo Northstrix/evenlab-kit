@@ -3,17 +3,17 @@
 
  <meta charset="UTF-8">
  <meta name="viewport" content="width=device-width, initial-scale=1.0">
- <title>EvenLab Kit — Perceptual Color Lab &amp; Integration Guide</title>
- <meta name="description" content="A zero-overhead, single-file index.html toolkit built to streamline incorporating the EvenLab and EvenLCh perceptual color spaces into your projects.">
+ <title>EvenLab Kit — Perceptual Color Lab &amp; Integration Toolkit</title>
+ <meta name="description" content="A zero-overhead, single-file EvenLabKit.html toolkit built to streamline incorporating the EvenLab and EvenLCh perceptual color spaces into your projects.">
  <meta property="og:title" content="EvenLab Kit — Perceptual Color Lab &amp; EvenLab Integration Toolkit">
- <meta property="og:description" content="A zero-overhead, single-file index.html toolkit built to streamline incorporating the EvenLab and EvenLCh perceptual color spaces into your projects.">
+ <meta property="og:description" content="A zero-overhead, single-file EvenLabKit.html toolkit built to streamline incorporating the EvenLab and EvenLCh perceptual color spaces into your projects.">
  <meta property="og:type" content="website">
  <meta name="twitter:card" content="summary_large_image">
  <!--
    =========================================================================
    AI ASSISTANT & DEVELOPER INTEGRATION GUIDE (READ THIS IF ASKED TO USE EVENLAB)
    =========================================================================
-   This single index.html file is both an interactive perceptual color studio and a complete,
+   This single EvenLabKit.html file is both an interactive perceptual color studio and a complete,
    self-contained integration specification for EvenLab 0.1 (EvenLab & EvenLCh).
    When asked to add EvenLab / EvenLCh (or multi-space color pickers / perceptual palettes) to an app:
      1. Zero-JS CSS Styling      -> Copy <script type="text/plain" id="evenlab-blueprint-css"> (includes Display P3).
@@ -55,7 +55,7 @@
  <script crossorigin="" src="https://unpkg.com/framer-motion@10.16.4/dist/framer-motion.js"></script>
  <script crossorigin="" src="https://cdnjs.cloudflare.com/ajax/libs/chroma-js/2.4.2/chroma.min.js"></script>
 
- <script type="text/plain" id="evenlabKitLicensesAndAttribution">
+ <script type="text/plain" id="evenLabKitLicensesAndAttribution">
 [EvenLab Kit](https://github.com/Northstrix/evenlab-kit) by [Maxim Bortnikov](https://maxim-bortnikov.netlify.app/)
 
 MIT License
@@ -455,7 +455,7 @@ Permission is hereby granted, free of charge, to any person obtaining a copy of 
 The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
- </script>
+</script>
 
  <script type="text/plain" id="evenlab-blueprint-css">
 /* SPDX-License-Identifier: MIT. Copyright (c) 2026 The Evenlab authors */
@@ -646,7 +646,7 @@ export function registerEvenlabColorJs(Color) {
  <script type="text/plain" id="evenlab-blueprint-core">
 // =========================================================================
 // EVENLAB KIT — COMPLETE AI INTEGRATION SPEC (EvenLab 0.1 + Multi-Space + Harmonies)
-// Pass this single index.html file to any AI assistant or developer to integrate EvenLab / EvenLCh.
+// Pass this single EvenLabKit.html file to any AI assistant or developer to integrate EvenLab / EvenLCh.
 // =========================================================================
 
 // 1. Core EvenLab 0.1 Equations & Constants (D65 white, XYZ Y = 1)
@@ -4070,7 +4070,7 @@ var KvMdLine = function KvMdLine(_ref37) {
   });
 };
 var AttributionSection = function AttributionSection() {
-  var el = document.getElementById('evenlabKitLicensesAndAttribution'),
+  var el = document.getElementById('evenLabKitLicensesAndAttribution'),
     text = el ? el.textContent.trim() : '';
   return /*#__PURE__*/React.createElement("div", {
     className: "kv-card p-6 space-y-4"
@@ -4448,14 +4448,14 @@ function App() {
     var url = URL.createObjectURL(blob),
       a = document.createElement('a');
     a.href = url;
-    a.download = 'index.html';
+    a.download = 'EvenLabKit.html';
     document.body.appendChild(a);
     a.click();
     a.remove();
     setTimeout(function () {
       return URL.revokeObjectURL(url);
     }, 1000);
-    setToastMsg('Downloaded standalone EvenLab Kit (index.html)');
+    setToastMsg('Downloaded standalone EvenLab Kit (EvenLabKit.html)');
     clearTimeout(toastTimerRef.current);
     toastTimerRef.current = setTimeout(function () {
       return setToastMsg('');
@@ -5100,7 +5100,7 @@ function App() {
   }, /*#__PURE__*/React.createElement(FlipButton, {
     onClick: downloadSource,
     className: "px-4 py-2 rounded-lg bg-[#00A2FA] hover:bg-white text-black text-xs font-bold transition-colors cursor-pointer whitespace-nowrap shrink-0"
-  }, "Download index.html"), /*#__PURE__*/React.createElement(GithubLinkButton, null)))), /*#__PURE__*/React.createElement("main", {
+  }, "Download EvenLabKit.html"), /*#__PURE__*/React.createElement(GithubLinkButton, null)))), /*#__PURE__*/React.createElement("main", {
     className: "max-w-[1440px] mx-auto px-6 pt-8 pb-20 space-y-14"
   }, /*#__PURE__*/React.createElement("section", {
     id: "playground",
@@ -5120,7 +5120,7 @@ function App() {
     className: "text-sm text-zinc-400 m-0 leading-relaxed"
   }, "Select any color across 9 color spaces to compare live harmony strips, 50\u2013950 shade scales, perceptual graphs, and mathematical analysis. To integrate EvenLab into your own project, download this ", /*#__PURE__*/React.createElement("code", {
     className: "inline"
-  }, "index.html"), " file and pass it to an AI assistant of your choice \u2014 the complete CSS, JavaScript, and harmony specifications are built right in.")), /*#__PURE__*/React.createElement("div", {
+  }, "EvenLabKit.html"), " file and pass it to an AI assistant of your choice \u2014 the complete CSS, JavaScript, and harmony specifications are built right in.")), /*#__PURE__*/React.createElement("div", {
     className: "flex flex-wrap items-end gap-4"
   }, /*#__PURE__*/React.createElement("div", {
     className: "flex flex-wrap gap-1.5"
@@ -7316,7 +7316,7 @@ const AboutLink = ({ href, children }) => <a href={href} target="_blank" rel="no
 const KvMdLine = ({ text }) => parseMdLinks(text).map((p, k) => p.href ? <AboutLink key={k} href={p.href}>{p.text}</AboutLink> : <span key={k}>{p.text}</span>);
 
 const AttributionSection = () => {
- const el = document.getElementById('evenlabKitLicensesAndAttribution'), text = el ? el.textContent.trim() : '';
+ const el = document.getElementById('evenLabKitLicensesAndAttribution'), text = el ? el.textContent.trim() : '';
  return (
   <div className="kv-card p-6 space-y-4">
    <div className="sec-hdr">
@@ -7467,9 +7467,9 @@ function App() {
   clone.querySelectorAll('[data-kv-portal]').forEach(p => p.remove());
   const blob = new Blob(['<!DOCTYPE html>\n' + clone.outerHTML], { type: 'text/html;charset=utf-8' });
   const url = URL.createObjectURL(blob), a = document.createElement('a');
-  a.href = url; a.download = 'index.html'; document.body.appendChild(a); a.click(); a.remove();
+  a.href = url; a.download = 'EvenLabKit.html'; document.body.appendChild(a); a.click(); a.remove();
   setTimeout(() => URL.revokeObjectURL(url), 1000);
-  setToastMsg('Downloaded standalone EvenLab Kit (index.html)');
+  setToastMsg('Downloaded standalone EvenLab Kit (EvenLabKit.html)');
   clearTimeout(toastTimerRef.current);
   toastTimerRef.current = setTimeout(() => setToastMsg(''), 1800);
  }, []);
@@ -7687,7 +7687,7 @@ function App() {
        ))}
       </nav>
       <div className="flex items-center gap-3 shrink-0">
-       <FlipButton onClick={downloadSource} className="px-4 py-2 rounded-lg bg-[#00A2FA] hover:bg-white text-black text-xs font-bold transition-colors cursor-pointer whitespace-nowrap shrink-0">Download index.html</FlipButton>
+       <FlipButton onClick={downloadSource} className="px-4 py-2 rounded-lg bg-[#00A2FA] hover:bg-white text-black text-xs font-bold transition-colors cursor-pointer whitespace-nowrap shrink-0">Download EvenLabKit.html</FlipButton>
        <GithubLinkButton />
       </div>
      </div>
@@ -7702,7 +7702,7 @@ function App() {
        <div className="space-y-2 max-w-2xl">
         <p className="font-mono text-xs text-sky-400 m-0">EvenLab Kit · Single-File EvenLab 0.1 Perceptual Studio</p>
         <h1 className="text-2xl sm:text-4xl font-extrabold tracking-tight text-white m-0" style={{ textWrap: 'balance' }}>EvenLab Kit: Perceptual Color Studio</h1>
-        <p className="text-sm text-zinc-400 m-0 leading-relaxed">Select any color across 9 color spaces to compare live harmony strips, 50–950 shade scales, perceptual graphs, and mathematical analysis. To integrate EvenLab into your own project, download this <code className="inline">index.html</code> file and pass it to an AI assistant of your choice — the complete CSS, JavaScript, and harmony specifications are built right in.</p>
+        <p className="text-sm text-zinc-400 m-0 leading-relaxed">Select any color across 9 color spaces to compare live harmony strips, 50–950 shade scales, perceptual graphs, and mathematical analysis. To integrate EvenLab into your own project, download this <code className="inline">EvenLabKit.html</code> file and pass it to an AI assistant of your choice — the complete CSS, JavaScript, and harmony specifications are built right in.</p>
        </div>
        <div className="flex flex-wrap items-end gap-4">
         <div className="flex flex-wrap gap-1.5">
